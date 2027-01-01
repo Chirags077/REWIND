@@ -1,0 +1,6 @@
+{
+  "name": "Daymark",
+  "description": "Animated personal goal dashboard with a kinetic 3D chronometer, daily intentions, tasks, monthly goals, focus timer, and daily check-ins.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

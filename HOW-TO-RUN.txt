@@ -1,0 +1,32 @@
+REWIND — How to Run This Project
+================================
+
+OPTION 1 — Open Instantly (No Setup, No Terminal)
+-------------------------------------------------
+Double-click:  index.html
+
+index.html IS the complete offline app (all HTML, CSS, and JavaScript packed
+into one file), so it opens the exact REWIND website directly in Chrome, Edge,
+or Safari — no server, no internet required.
+Your tasks, goals, focus sessions, and 360-day history save locally in your browser.
+After editing the React source, regenerate it with:  npm run build:offline
+
+
+OPTION 2 — Run & Edit in VS Code (Full Source Project)
+------------------------------------------------------
+1. Extract this entire ZIP into a folder.
+2. Open the "rewind-app" folder in VS Code.
+3. Open a Terminal in VS Code and run:
+     npm install
+     npm run dev
+4. Open the URL shown in the terminal:
+     http://localhost:3000/dev.html
+
+(index.html is the generated offline app; the editable dev entry is dev.html.
+ If you previously saw an older cached app, press Ctrl+Shift+R / Cmd+Shift+R once — the updated app automatically clears stale dev service workers.)
+
+
+OPTION 3 — Build for Production / GitHub Pages / Vercel
+-------------------------------------------------------
+     npm run build
+     npm run preview
